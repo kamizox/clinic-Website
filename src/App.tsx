@@ -26,7 +26,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter>
+      <BrowserRouter basename="/clinic-Website">
         <AuthProvider>
           <Routes>
             <Route path="/login" element={<LoginRoute />} />
